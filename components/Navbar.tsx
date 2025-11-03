@@ -15,8 +15,8 @@ export default function Navbar() {
           {/* <Link href="/academics">শ্রেণিসমূহ</Link>
           <Link href="/notices">নোটিস বোর্ড</Link>
           <Link href="/gallery">গ্যালারি</Link> */}
-          {/* <Link href="/teachers">শিক্ষক মণ্ডলী</Link>
-          <Link href="/contact">যোগাযোগ</Link> */}
+          <Link href="/teachers">শিক্ষক মণ্ডলী</Link>
+          <Link href="/contact">যোগাযোগ</Link>
         </nav>
         {/* <button className="bg-green-600 text-white px-4 py-2 rounded-md hover:bg-green-700">
           ভর্তি ফর্ম
